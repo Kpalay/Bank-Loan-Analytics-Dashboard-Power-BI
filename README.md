@@ -7,10 +7,10 @@ how much was repaid, and which loan purposes carry the most risk.
 
 ## Dashboard Preview
 ### Summary Page
-![Summary page](images/bank_loan_summary.png)
+![Summary page](bank_loan_summary.png)
 
 ### Overview Page
-![Overview page](images/bank_loan_overview.png)
+![Overview page](bank_loan_overview.png)
 
 ## Key Metrics
 | Metric | Value |
@@ -79,19 +79,13 @@ It is used here for learning and portfolio purposes.
 and the dataset was reduced from 38,576 to 38,487 rows. Rates for the purposes that absorbed them reflect this change.
 
 ## Project Structure
-
-bank-loan-analytics-dashboard-power-bi/
-├── README.md
-├── dashboard/
-│   └── bank_loan_dashboard.pbix
-├── data/
-│   └── bank_loan_data.xlsx
-└── images/
-    ├── bank_loan_summary.png
-    └── bank_loan_overview.png
+README.md
+bank_loan_dashboard.pbix
+bank_loan_summary.png
+bank_loan_overview.png
 
 ## How to Use
-1. Download `dashboard/bank_loan_dashboard.pbix`.
+1. 1. Download `bank_loan_dashboard.pbix`.
 2. Open it in Power BI Desktop.
 3. Use the slicers to explore the data.
 4. Click **Reset Filters** to start again.
