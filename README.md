@@ -85,7 +85,7 @@ bank_loan_summary.png
 bank_loan_overview.png
 
 ## How to Use
-1. 1. Download `bank_loan_dashboard.pbix`.
+1. Download `bank_loan_dashboard.pbix`.
 2. Open it in Power BI Desktop.
 3. Use the slicers to explore the data.
 4. Click **Reset Filters** to start again.
